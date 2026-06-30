@@ -44,14 +44,15 @@ The scraped dataset was analyzed to understand its structure and identify useful
 ## Project Structure
 
 ```
-CodeAlpha-Web-Scraping-and-EDA/
-│
+codealpha_tasks
+├
 ├── README.md
 ├── requirements.txt
 ├── web_scraping.py
 ├── eda.py
 ├── books_dataset.csv
 ├── price_distribution.png
+├── Untitled0.ipynb
 └── LICENSE
 ```
 
